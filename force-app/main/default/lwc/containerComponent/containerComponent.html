@@ -1,0 +1,16 @@
+<template>
+    Container Component
+    <br/>
+    Data from Owner Component {hi}
+    <br/>
+    <template for:each={productList} for:item="product">
+        <div key={product.id}>
+            <c-child-component product-id={product.id} product-name={product.name} product-price={product.price}></c-child-component>
+        </div>
+    </template>
+    <template lwc:if={parentcalled}>
+        Parent called!
+    </template>
+    <br/>
+  
+</template>

@@ -1,0 +1,11 @@
+<template>
+    <c-child-component dob='23Sept'></c-child-component>
+        <div class="slds-p-around_medium lgc-bg">
+            <lightning-input type="text" label="Enter some text" value={inputValue} onchange={showNewValue} ></lightning-input>
+            <!--<button oncick={showNewValue}>Change</button>-->
+            <lightning-input label="Display the above text" value={newValue}></lightning-input>
+        </div>
+
+        {personalDetails}
+
+</template>

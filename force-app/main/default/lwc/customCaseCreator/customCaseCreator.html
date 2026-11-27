@@ -1,0 +1,10 @@
+<template>
+    <lightning-card titile="Custom Case Creator">
+        <lightning-input title="Subject" label="Subject" onchange={handlesubject} value={subject}></lightning-input>
+        <lightning-input title="Status" label="Status" onchange={handlestatus} value={status}></lightning-input>
+        <lightning-input title="Priority" label="Priority" onchange={handlepriority} value={priority}></lightning-input>
+        <lightning-input title="Type" label="Type" onchange={handletype} value={type}></lightning-input>
+        <lightning-button name="Create case" label="Create case" onclick={createCaseHandler}></lightning-button>
+    </lightning-card>
+    
+</template>

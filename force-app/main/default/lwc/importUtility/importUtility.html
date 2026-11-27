@@ -1,0 +1,12 @@
+<template>
+    <lightning-card>
+        <img src={src}/>
+        <p lwc:if={prodValue}>
+            Paragraph in prod
+        </p>
+        <p lwc:else>
+            Paragrapgh in sandbox
+        </p>
+    </lightning-card>
+
+</template>
